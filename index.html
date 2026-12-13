@@ -51,6 +51,16 @@
     <p>كربلاء المقدسة - شارع المخيم | الحجوزات: 07753000300</p>
     <p> جميع الحقوق محفوظة © فندق رويال كربلاء</p>
   </footer>
-  <script src="js/script.js"></script>
+  <script>
+document.addEventListener("click", function (e) {
+  const clickedImg = e.target.closest("img");
+  if (!clickedImg) return;
+  const bigImg = document.querySelector("#bigImg, .big-img img, .main-img img");
+  if (bigImg && clickedImg !== bigImg) {
+    bigImg.src = clickedImg.src;
+    bigImg.alt = clickedImg.alt;
+  }
+});
+</script>
 </body>
 </html>
