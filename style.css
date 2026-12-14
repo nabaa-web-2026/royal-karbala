@@ -69,5 +69,6 @@ footer { background: #000; border-top: 2px solid var(--gold); text-align: center
   object-fit: cover;
   cursor: pointer;
 }
-  
-}   
+img{
+  max-width:100%;
+}
