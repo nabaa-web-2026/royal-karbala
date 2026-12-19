@@ -8,20 +8,21 @@
 </head>
 <body>
   <header>
-    <img src="logo.jpg" alt="شعار فندق رويال كربلاء" class="logo">
+    <img src="images/logo.jpg" alt="شعار فندق رويال كربلاء" class="logo">
     <button id="menuBtn" type="button">القائمة ☰</button>
     <nav id="menu">
       <a href="index.html" class="active">الرئيسية</a>
       <a href="about.html">من نحن</a>
+      <a href="booking.html">الحجز</a>
       <a href="contact.html">اتصل بنا</a>
     </nav>
   </header>
 
   <main>
     <section class="hero">
-      <h1> فندق رويال كربلاء</h1>
+      <h1>فندق رويال كربلاء</h1>
       <p>فندق 5 نجوم في شارع المخيم، على بعد 650 إلى 700 متر من مرقد الإمام الحسين (ع)</p>
-      <a class="btn" href="contact.html">احجز الآن</a>
+      <a class="btn" href="booking.html">احجز الآن</a>
     </section>
 
     <section>
@@ -35,32 +36,22 @@
 
     <section>
       <h2>معرض الصور</h2>
-      <img id="bigImg" src="lobby.jpg" alt="واجهة الفندق ليلاً" class="big">
+      <img id="bigImg" src="images/lobby.jpg" alt="واجهة الفندق ليلاً" class="big">
       <div class="thumbs">
-        <img src="hotel-night.jpg" alt="واجهة الفندق ليلاً">
-        <img src="lobby.jpg" alt="الردهة والثريا الذهبية">
-        <img src="stairs.jpg" alt="الدرج الرئيسي">
-        <img src="pool.jpg" alt="المسبح الداخلي">
-        <img src="food.jpg" alt="بوفية الطعام">
-        <img src="room.jpg" alt="غرف نوم فاخره">
+        <img src="images/hotel-night.jpg" alt="واجهة الفندق ليلاً">
+        <img src="images/lobby.jpg" alt="الردهة والثريا الذهبية">
+        <img src="images/stairs.jpg" alt="الدرج الرئيسي">
+        <img src="images/pool.jpg" alt="المسبح الداخلي">
+        <img src="images/food.jpg" alt="بوفية الطعام">
+        <img src="images/room.jpg" alt="غرف نوم فاخره">
       </div>
     </section>
   </main>
 
   <footer>
     <p>كربلاء المقدسة - شارع المخيم | الحجوزات: 07753000300</p>
-    <p> جميع الحقوق محفوظة © فندق رويال كربلاء</p>
+    <p>جميع الحقوق محفوظة © فندق رويال كربلاء</p>
   </footer>
-  <script>
-document.addEventListener("click", function (e) {
-  const clickedImg = e.target.closest("img");
-  if (!clickedImg) return;
-  const bigImg = document.querySelector("#bigImg, .big-img img, .main-img img");
-  if (bigImg && clickedImg !== bigImg) {
-    bigImg.src = clickedImg.src;
-    bigImg.alt = clickedImg.alt;
-  }
-});
-</script>
+  <script src="js/script.js"></script>
 </body>
 </html>
