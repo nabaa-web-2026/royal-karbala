@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الحجز - فندق رويال كربلاء</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <img src="images/logo.jpg" alt="شعار فندق رويال كربلاء" class="logo">
+    <button id="menuBtn" type="button">القائمة ☰</button>
+    <nav id="menu">
+      <a href="index.html">الرئيسية</a>
+      <a href="about.html">من نحن</a>
+      <a href="booking.html" class="active">الحجز</a>
+      <a href="contact.html">اتصل بنا</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h1>احجز غرفتك</h1>
+      <form id="bookingForm">
+        <label for="bname">الاسم الكامل</label>
+        <input type="text" id="bname" name="bname">
+
+        <label for="bphone">رقم الهاتف</label>
+        <input type="tel" id="bphone" name="bphone">
+
+        <label for="checkin">تاريخ الوصول</label>
+        <input type="date" id="checkin" name="checkin">
+
+        <label for="checkout">تاريخ المغادرة</label>
+        <input type="date" id="checkout" name="checkout">
+
+        <label for="roomType">نوع الغرفة</label>
+        <select id="roomType" name="roomType">
+          <option value="">اختر نوع الغرفة</option>
+          <option value="double">مفردة أو ثنائية</option>
+          <option value="triple">ثلاثية</option>
+          <option value="suite">جناح</option>
+        </select>
+
+        <label for="guests">عدد الأشخاص</label>
+        <input type="number" id="guests" name="guests" min="1" max="10">
+
+        <p id="bookMsg"></p>
+        <button type="submit" class="btn">أرسل طلب الحجز</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>كربلاء المقدسة - شارع المخيم | الحجوزات: 07753000300</p>
+    <p>جميع الحقوق محفوظة © فندق رويال كربلاء</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
